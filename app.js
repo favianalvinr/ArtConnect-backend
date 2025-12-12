@@ -13,10 +13,7 @@ const app = express();
 // Allow local frontend dev servers (common Vite ports) during development
 app.use(
   cors({
-    origin: [
-      "http://localhost:5173", // Vite default dev server (shown in screenshot)
-      "http://localhost:5713", // existing allowed origin
-    ],
+    origin: [ "https://artconnect-fronten-4jw7svre0-favianalvinrs-projects.vercel.app/"],
     methods: ["GET", "POST", "PUT", "DELETE"],
     allowedHeaders: ["Content-Type", "Authorization"],
   })
